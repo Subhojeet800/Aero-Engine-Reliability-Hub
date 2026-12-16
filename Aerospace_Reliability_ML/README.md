@@ -50,6 +50,12 @@ A commonly used public mirror is also available at [CMAPSSData on GitHub](https:
 
 No model-performance values are stated here; add the measured validation and test results from the completed notebook rather than using illustrative numbers.
 
+## Live Power BI dashboard
+
+[Open the interactive Power BI report](https://app.powerbi.com/groups/me/reports/caf83a9b-f796-4d8d-b7c5-dc550fa33e9e/f6ed61864acdc2b05bac?experience=power-bi)
+
+Access may require signing in with an account that has permission to view the report.
+
 ## Power BI dashboard
 
 The report is organised into these analysis pages:
